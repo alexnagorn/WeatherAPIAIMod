@@ -1,0 +1,7 @@
+.git
+.idea
+target
+allure-results
+allure-report
+.env
+*.log

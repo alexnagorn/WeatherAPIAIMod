@@ -1,0 +1,11 @@
+services:
+  weather-tests:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ../allure-results:/app/allure-results
+      - ../allure-report:/app/allure-report
+    environment:
+      API_BASE_URL: https://api.openweathermap.org
+      OPENWEATHER_API_KEY: ${OPENWEATHER_API_KEY:?Set OPENWEATHER_API_KEY before starting the tests}

@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Product defects",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*AssertionError.*",
+    "traceRegex": ".*api\\.client\\.WeatherApiClient.*"
+  },
+  {
+    "name": "Test defects",
+    "matchedStatuses": ["failed", "broken"],
+    "messageRegex": ".*(NullPointerException|ClassCastException|JsonProcessingException).*",
+    "traceRegex": ".*(test|Test).*"
+  },
+  {
+    "name": "Broken tests",
+    "matchedStatuses": ["broken"],
+    "messageRegex": ".*(NoSuchMethodError|NoClassDefFoundError|ClassNotFoundException).*"
+  },
+  {
+    "name": "Environment / network issues",
+    "matchedStatuses": ["broken", "failed"],
+    "messageRegex": ".*(ConnectException|SocketTimeoutException|UnknownHostException|SSLHandshakeException).*"
+  },
+  {
+    "name": "Other",
+    "matchedStatuses": []
+  }
+]

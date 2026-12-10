@@ -1,0 +1,7 @@
+{
+  "name": "Local Run",
+  "type": "local",
+  "buildName": "WeatherAPI Tests",
+  "buildOrder": 1,
+  "reportName": "WeatherAPI Test Report"
+}
